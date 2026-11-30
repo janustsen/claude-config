@@ -8,6 +8,6 @@ Ideation and specs start with `/grill-with-docs`. Code work follows `poteto-disc
 
 Route complex work to Claude or Codex and simple work to Grok or Muse Spark. Move a simple task to Claude or Codex after it fails verification twice. Firstmate's crew dispatch configuration controls routing. Use `gh-axi` for GitHub and `chrome-devtools-axi` for the browser.
 
-Nothing merges without the owner's explicit word for that pull request, and never enable auto-merge. Pass the project's checks on the exact current PR head. Never bypass failed checks or repository protections. Honor an explicit request to stop before merge.
+Follow the project's delivery and merge authority. Pass its checks on the exact current PR head. Never bypass failed checks or repository protections. Honor an explicit request to stop before merge. Capy agents still merge only on the owner's explicit word for that pull request.
 
 Present substantial plans and review decisions visually, with annotations. Present decisions as multiple choice.
